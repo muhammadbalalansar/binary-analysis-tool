@@ -33,7 +33,7 @@
 ```bash
 docker compose up -d
 ```
-
+    
 Visit `http://localhost:22784`
 
 > [!TIP]
