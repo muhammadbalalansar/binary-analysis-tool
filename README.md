@@ -42,7 +42,7 @@ Visit `http://localhost:22784`
 > Install: `curl -sSf https://just.systems/install.sh | bash -s -- --to ~/.local/bin`
 
 ## Stack:
-
+    
 **Backend:** Rust, Axum, goblin, iced-x86, yara-x, SQLx, PostgreSQL
 
 **Frontend:** React 19, TypeScript, Vite, TanStack Query, Zustand, Zod, SCSS Modules. 
